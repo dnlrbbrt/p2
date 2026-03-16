@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Robbert | Tech Portfolio</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Portfolio of Daniel Robbert: Self-Taught Developer, iOS App Founder, and Builder shipping real software products.">
+
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <main class="desktop">
+        <div class="icons-grid">
+            <div class="desktop-icon" onclick="openWindow('about-window')">
+                <img src="https://win98icons.alexmeub.com/icons/png/directory_explorer-5.png" alt="My Computer">
+                <span>About.exe</span>
+            </div>
+            <div class="desktop-icon" onclick="openWindow('experience-window')">
+                <img src="https://win98icons.alexmeub.com/icons/png/gears-0.png" alt="Experience">
+                <span>Experience.txt</span>
+            </div>
+            <div class="desktop-icon" onclick="openWindow('projects-window')">
+                <img src="https://win98icons.alexmeub.com/icons/png/cd_audio_cd_a-4.png" alt="Projects">
+                <span>Projects.app</span>
+            </div>
+            <a href="https://apps.apple.com/gb/app/mobmaps/id6753965737" target="_blank" class="desktop-icon">
+                <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/fe/7a/81fe7a00-c658-94b0-8fee-cdcc44f67f50/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+                    alt="MobMaps" style="border-radius: 6px;">
+                <span>MobMaps.url</span>
+            </a>
+            <div class="desktop-icon" onclick="openWindow('tech-window')">
+                <img src="computer-icon.png" alt="Tech">
+                <span>TechWork.exe</span>
+            </div>
+        </div>
+
+        <!-- About Window -->
+        <div id="about-window" class="win98-window draggable" style="top: 10%; left: 10%;">
+            <div class="window-header">
+                <div class="window-title">
+                    <img src="https://win98icons.alexmeub.com/icons/png/directory_explorer-5.png" alt="icon">
+                    <span>About_Me.exe</span>
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn close-btn" onclick="closeWindow('about-window')">X</button>
+                </div>
+            </div>
+            <div class="window-body">
+                <h1>Daniel Robbert</h1>
+                <p><strong>Self-Taught Developer · iOS App Founder · Builder</strong></p>
+                <p>California-based self-taught developer who ships real software products. Founded and launched a live iOS app with 200+ daily users, built 30+ custom tools across data pipelines, automation, and AI, and deployed algorithmic trading systems using chaos theory and ML. I go from idea to working product independently.</p>
+                <div class="skills-box">
+                    <h3>Core Stats:</h3>
+                    <ul>
+                        <li>Engineering: Python, JavaScript, TypeScript, SQL, PLpgSQL, Bash, Docker, Node.js, PostgreSQL, Supabase, APIs, WebSockets, GitHub Actions</li>
+                        <li>Product Dev: iOS App Launch (MobMaps), 30+ Custom Tools Built</li>
+                        <li>Automation &amp; AI: Workflow Automation, Algorithmic Trading Bots, LLM Integration, Make.com, OpenClaw, Cursor</li>
+                        <li>Web Dev: HTML/CSS, Vanilla JS, Responsive Design, GitHub Pages, Netlify, Vercel</li>
+                        <li>Data &amp; ML: HMM, KMeans, GMM, Transformer architectures, Chaos metrics (Hurst, Lyapunov, Fractal Dimension)</li>
+                    </ul>
+                </div>
+                <p>Contact: dnlrbbrt@gmail.com | 925-550-7623</p>
+            </div>
+        </div>
+
+        <!-- Experience Window -->
+        <div id="experience-window" class="win98-window draggable" style="top: 15%; left: 45%;">
+            <div class="window-header">
+                <div class="window-title">
+                    <img src="https://win98icons.alexmeub.com/icons/png/gears-0.png" alt="icon">
+                    <span>Experience.txt</span>
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn close-btn" onclick="closeWindow('experience-window')">X</button>
+                </div>
+            </div>
+            <div class="window-body terminal-style">
+                <p>C:\> run experience.bat</p>
+                <br>
+                <h3>> FOUNDER @ MobMaps (iOS App)</h3>
+                <p class="date">[2025 - Present]</p>
+                <ul>
+                    <li>Conceived, designed, and launched a full iOS app end-to-end.</li>
+                    <li>GPS-based skate spot finder live on the App Store.</li>
+                    <li>200+ daily active users acquired organically in month 1.</li>
+                    <li>Full product roadmap, backend, and deployment — solo.</li>
+                </ul>
+                <br>
+                <h3>> INDEPENDENT DEVELOPER & BUILDER</h3>
+                <p class="date">[2023 - Present]</p>
+                <ul>
+                    <li>30+ custom tools built spanning content workflows, data pipelines, and automation.</li>
+                    <li>Deployed chaos-theory-based market analysis platform with ML regime detection.</li>
+                    <li>Built AI/LLM-powered pipelines integrating Claude API and OpenClaw for agentic tasks.</li>
+                    <li>End-to-end workflow automations connecting APIs, triggers, and data transforms.</li>
+                    <li>Production websites deployed on GitHub Pages, Netlify, and Vercel.</li>
+                </ul>
+                <br>
+                <h3>> HEAD OF CONTENT OPERATIONS @ Braille Skateboarding</h3>
+                <p class="date">[2019 - 2024]</p>
+                <ul>
+                    <li>Built internal tools and automations to scale a 5M-subscriber YouTube operation.</li>
+                    <li>Data-driven content strategy using SEO analysis and A/B testing systems.</li>
+                    <li>Managed multi-platform publishing pipelines and production workflows.</li>
+                </ul>
+                <p class="blink-cursor">_</p>
+            </div>
+        </div>
+
+        <!-- Projects Window -->
+        <div id="projects-window" class="win98-window draggable" style="top: 30%; left: 30%; display: none;">
+            <div class="window-header">
+                <div class="window-title">
+                    <img src="https://win98icons.alexmeub.com/icons/png/cd_audio_cd_a-4.png" alt="icon">
+                    <span>Projects.app</span>
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn close-btn" onclick="closeWindow('projects-window')">X</button>
+                </div>
+            </div>
+            <div class="window-body">
+                <div class="project-card">
+                    <h3>📱 MobMaps (iOS App) - Founder</h3>
+                    <p>Skate Spot Finder App launched in 2025.</p>
+                    <ul>
+                        <li>GPS-based skateboarding spot locator.</li>
+                        <li>Acquired 200 initial daily users in month 1 organically.</li>
+                        <li>Solely designed and built the full iOS app end-to-end.</li>
+                    </ul>
+                    <a href="https://apps.apple.com/gb/app/mobmaps/id6753965737" target="_blank"
+                        class="cyber-btn">Download on App Store</a>
+                </div>
+                <hr class="win-divider">
+                <div class="project-card">
+                    <h3>📈 Chaos Market Analysis Tool</h3>
+                    <p>Quantitative research platform applying chaos theory and nonlinear dynamics to financial markets. Characterizes market regime states rather than predicting prices.</p>
+                    <ul>
+                        <li>Computes chaos metrics: Hurst exponent, Lyapunov exponent, fractal dimension, Shannon entropy.</li>
+                        <li>Ensemble regime detection using HMM, KMeans, GMM, and Transformer architectures.</li>
+                        <li>Generates instability probability signals and deterministic LONG/SHORT/WAIT outputs.</li>
+                        <li>Tracks SPY, QQQ, VIX, BTC-USD, CL=F, ^TNX with phase space visualization.</li>
+                    </ul>
+                    <a href="https://github.com/dnlrbbrt/chaos-market-analysis-tool" target="_blank" class="cyber-btn">View on GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tech Work Window -->
+        <div id="tech-window" class="win98-window draggable" style="top: 15%; left: 25%; display: none;">
+            <div class="window-header">
+                <div class="window-title">
+                    <img src="computer-icon.png" alt="icon">
+                    <span>TechWork.exe</span>
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn close-btn" onclick="closeWindow('tech-window')">X</button>
+                </div>
+            </div>
+            <div class="window-body">
+                <h1>Technical Work</h1>
+                <p><strong>Self-taught builder shipping real products and tools.</strong></p>
+                <hr class="win-divider">
+
+                <div class="project-card">
+                    <h3>🛠️ 30+ Custom Tools Built</h3>
+                    <p>Designed and shipped over 30 internal tools spanning content workflows, data pipelines, and productivity automation. Went from idea to working product independently using AI-assisted development.</p>
+                </div>
+
+                <hr class="win-divider">
+
+                <div class="project-card">
+                    <h3>📱 iOS App: MobMaps (Founder)</h3>
+                    <p>Conceived, spec'd, and launched a GPS-based skate spot finder on the App Store. Defined the full product roadmap, coordinated development, and grew to 200+ daily active users organically in month one.</p>
+                </div>
+
+                <hr class="win-divider">
+
+                <div class="project-card">
+                    <h3>📈 Algorithmic Trading Bots</h3>
+                    <p>Built and deployed automated trading systems including a chaos-theory-based market analysis platform. Implemented regime detection models using HMM, KMeans, GMM, and Transformer architectures to generate LONG/SHORT/WAIT signals across SPY, QQQ, BTC, and more.</p>
+                </div>
+
+                <hr class="win-divider">
+
+                <div class="project-card">
+                    <h3>⚙️ Workflow Automation</h3>
+                    <p>Built end-to-end automations that eliminate repetitive manual work across content production, publishing, and operations. Connects APIs, triggers, and data transforms into reliable pipelines that run without intervention.</p>
+                </div>
+
+                <hr class="win-divider">
+
+                <div class="project-card">
+                    <h3>🤖 AI &amp; LLM Integration</h3>
+                    <p>Hands-on experience integrating large language models into real workflows. Configured and deployed OpenClaw for agentic task execution, built Claude API-powered tools, and developed multi-step AI pipelines for content, research, and automation tasks.</p>
+                </div>
+
+                <hr class="win-divider">
+
+                <div class="project-card">
+                    <h3>🌐 Web Development</h3>
+                    <p>Built production websites from scratch including this portfolio and client sites for restaurants. Custom CSS, vanilla JS, responsive layout, deployed via GitHub Pages, Netlify, Shopify, and Vercel.</p>
+                </div>
+
+                <hr class="win-divider">
+
+                <div class="project-card">
+                    <h3>🧰 Stack</h3>
+                    <p>Python · JavaScript · TypeScript · HTML/CSS · PLpgSQL · SQL · Bash · Docker · Git · APIs · WebSockets · Supabase · PostgreSQL · Node.js · Make.com · GitHub Actions · iOS App Store deployment · Cursor · OpenClaw</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Taskbar -->
+    <div class="taskbar">
+        <button class="start-btn win-btn" onclick="toggleStartMenu()">
+            <img src="https://win98icons.alexmeub.com/icons/png/windows-0.png" alt="Start">
+            <span style="font-weight: bold; margin-left: 4px;">Start</span>
+        </button>
+        <div class="taskbar-divider"></div>
+        <div class="open-apps" id="taskbar-apps">
+            <!-- Populated via JS -->
+        </div>
+        <div class="system-tray">
+            <span id="clock" class="clock">12:00 PM</span>
+        </div>
+    </div>
+
+    <!-- Start Menu -->
+    <div id="start-menu" class="start-menu hidden">
+        <div class="start-sidebar">
+            <p class="sidebar-text">Windows 98</p>
+        </div>
+        <div class="start-items">
+            <a href="https://mail.google.com/mail/?view=cm&to=dnlrbbrt@gmail.com" target="_blank" class="start-item">
+                <img src="https://win98icons.alexmeub.com/icons/png/message_envelope_open-0.png" alt="Email"> Email Me
+            </a>
+            <div class="start-divider"></div>
+            <div class="start-item" onclick="openWindow('projects-window'); toggleStartMenu();">
+                <img src="https://win98icons.alexmeub.com/icons/png/cd_audio_cd_a-4.png" alt="Programs"> Programs
+            </div>
+            <div class="start-item" onclick="openWindow('tech-window'); toggleStartMenu();">
+                <img src="computer-icon.png" alt="Tech"> Tech Work
+            </div>
+            <div class="start-divider"></div>
+            <div class="start-item shut-down">
+                <img src="https://win98icons.alexmeub.com/icons/png/shut_down_normal-2.png" alt="Shutdown"> Shut Down...
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
